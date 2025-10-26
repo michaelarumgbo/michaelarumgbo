@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @michealarumgbo
-- 👀 I’m interested in Web Dev & Design/Programming 
-- 🌱 I’m currently learning 
-- 💞️ I’m looking to collaborate on projects
-- 📫 How to reach me arumgbomicheal@gmail.com
+- 👀 I’m interested in Developing Scalable Systems an softwares 
+- 💞️ I’m open to collaborate on projects
+- 📫 You can reach me on gmail @ arumgbomicheal@gmail.com
 
 <!---
 michealarumgbo/michealarumgbo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
