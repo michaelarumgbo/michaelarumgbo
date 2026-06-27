@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @michealarumgbo
-- 👀 I’m interested in Developing Scalable Systems an softwares 
+- 👀 I’m interested in Developing Scalable Systems and softwares 
 - 💞️ I’m open to collaborate on projects
 - 📫 You can reach me on gmail @ arumgbomicheal@gmail.com
 
