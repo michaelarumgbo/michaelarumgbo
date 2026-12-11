@@ -33,7 +33,7 @@ Finishing tests, CI/CD and docs for PayCore, then building a background job runn
 
 ## Contact
 
-[Email](mailto:arumgbomichael@gmail.com) · [LinkedIn]([www.linkedin.com/in/michael-arumgbo-13245a252)
+[Email](mailto:arumgbomichael@gmail.com) · [LinkedIn](https://[www.linkedin.com/in/michael-arumgbo-13245a252)
 <!---
 michealarumgbo/michealarumgbo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
