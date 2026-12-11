@@ -18,9 +18,9 @@ I focus on backend correctness: data integrity, concurrency, and failure handlin
 | | |
 |---|---|
 | **Languages** | JavaScript (Node.js), Python, SQL |
-| **Backend** | Express.js, REST APIs, webhooks |
+| **Backend** | Express.js, REST APIs, JWT, Socket IO, Mongoose |
 | **Data** | PostgreSQL, MongoDB, Redis |
-| **Frontend** | Vue.js |
+| **Frontend** | Vue.js, Tailwind, HTML |
 
 ## Experience
 
