@@ -1,8 +1,6 @@
 # Michael Arumgbo
 
-**Backend software engineer** building reliable, scalable systems with Node.js, PostgreSQL and Redis.
-BSc Computer Science, University of Nigeria, Nsukka · Based in Asaba, Nigeria · Open to remote and relocation
-
+**Backend software engineer** building reliable, scalable systems with Node.js, PostgreSQL and Redis · 📍 Nigeria · Open to remote and relocation
 
 ## Tech
 
