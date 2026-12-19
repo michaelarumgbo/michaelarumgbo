@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | **Languages** | JavaScript (Node.js), Python, SQL |
-| **Backend** | Express.js, REST APIs, JWT, Socket IO, Mongoose |
+| **Backend** | Express.js, REST APIs, JWT, Socket IO, Mongoose, BullMQ |
 | **Data** | PostgreSQL, MongoDB, Redis |
 | **Frontend** | Vue.js, Tailwind, HTML |
 
