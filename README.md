@@ -1,6 +1,6 @@
 # Michael Arumgbo
 
-**Backend software engineer** building reliable, scalable systems with Node.js, PostgreSQL and Redis · 📍 Nigeria · Open to remote and relocation
+**Backend software engineer** building reliable, scalable systems with Node.js · 📍 Nigeria · Open to work
 
 ## Tech
 
